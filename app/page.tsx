@@ -8,8 +8,8 @@ const hasPortrait = true;
 
 const sections = [
   
-  { number: "02", title: "Projekty", slug: "projekty", description: "Nápady, analýzy a realizace", arrow: "↗" },
-  { number: "01", title: "Studium", slug: "studium", description: "Moje vzdělání a studijní výstupy", arrow: "↗" },
+  { number: "01", title: "Projekty", slug: "projekty", description: "Nápady, analýzy a realizace", arrow: "↗" },
+  { number: "02", title: "Studium", slug: "studium", description: "Moje vzdělání a studijní výstupy", arrow: "↗" },
   { number: "03", title: "O mně", slug: "o-mne", description: "Kdo jsem a co mě zajímá", arrow: "↗" },
  /* { number: "04", title: "Dovednosti", slug: "dovednosti", description: "Nástroje a oblasti, ve kterých se rozvíjím", arrow: "↗" },
   { number: "05", title: "Pracovní zkušenosti", slug: "zkusenosti", description: "Moje dosavadní praxe", arrow: "↗" },*/
@@ -47,8 +47,7 @@ export default function Home() {
         <div className="hero-copy">
           <h1 id="main-heading">Jakub<br /><span>Vávra</span><span className="period">.</span></h1>
           <div className="hero-description">
-            <p>Studuji <strong>Podnikovou informatiku</strong> na Masarykově univerzitě. Zajímá mě, jak se propojují technologie, data a&nbsp;podniková ekonomika.</p>
-            <p>Tato stránka slouží jako mé studijní portfolio a&nbsp;místo pro sdílení projektů a zkušeností.</p>
+            <p>Studuji Podnikovou informatiku na Masarykově univerzitě. Tato stránka slouží jako mé studijní portfolio a&nbsp;místo pro sdílení projektů a zkušeností.</p>
           </div>
           <div className="hero-actions">
             <Link className="button-primary" href="/projekty">Prohlédnout projekty <ArrowIcon /></Link>

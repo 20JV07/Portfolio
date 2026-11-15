@@ -96,10 +96,46 @@ export const projects: PortfolioProject[] = [
   {
     id: "hejtman-2026",
     title: "Volební aplikace pro soutěž Den hejtmanem",
-    description: "Popis",
+    description: (
+    <>
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Kontext</span>
+        <p>
+          Tuto aplikaci jsem chtěl vytvořit po zkušenostech s organizováním soutěže Den hejtmanem.
+          Její součástí jsou také simulované volby, jejichž výsledky je potřeba rychle vyhodnotit. 
+          S&nbsp;rostoucím počtem účastníků se však ruční zpracování stalo bez specializovaného 
+          nástroje prakticky neproveditelné.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co jsem se naučil</span>
+        <p>
+          Při vývoji projektu jsem si upevnil znalosti objektově orientovaného programování. 
+          Částečně jsem navázal na svůj loňský projekt v&nbsp;Javě, ale snažil jsem se celkové zpracování 
+          aplikace posunout na vyšší úroveň. Zaměřil jsem se především na uživatelskou přívětivost. Použil
+          jsem například externí knihovny pro práci s&nbsp;PDF soubory, což koncovému uživateli výrazně 
+          usnadňuje manipulaci s&nbsp;daty. Novou zkušeností pro mě byla práce 
+          s&nbsp;pevně daným zadáním: průběh voleb a&nbsp;pravidla volebního systému přesně vymezily parametry, 
+          kterým jsem musel aplikaci ušít na míru.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co bych příště změnil</span>
+        <p>
+          Celkově jsem byl s&nbsp;aplikací spokojen, přestože některé chyby jsem odhalil až při ostrém použití. 
+          Proto bych příště věnoval větší pozornost testování, které bych více systematizoval, abych spolehlivě pokryl 
+          všechny uživatelské scénáře. Více bych také zapojil budoucí uživatele už do fáze návrhu, protože 
+          aplikaci jsem nevytvářel jen pro sebe, ale i&nbsp;pro ostatní členy organizačního týmu.
+        </p>
+      </div>
+
+    </>
+  ),
     studyLevel: "secondary",
     year: 2026,
-    tags: ["Programování", "Den hejtmanem", "Ročníkový projekt"],
+    tags: ["Vlastní projekt", "Den hejtmanem"],
     attachments: [
       {
         label: "Dokumentace k projektu",
@@ -147,7 +183,7 @@ export const projects: PortfolioProject[] = [
           přičemž jsem nakonec zvolil oblast, která je mi sice tematicky blízká, ale z&nbsp;hlediska případné 
           proveditelnosti poměrně ambiciózní. Pokud budu v&nbsp;budoucnu 
           zpracovávat podobnou případovou studii, zamyslel bych se více nad tím, jestli nezvolit 
-          jednodušší příklad, který by mi třeba nebyl tak blízky, ale pomohl by mi metody snáze 
+          jednodušší příklad, který by mi třeba nebyl tak blízký, ale pomohl by mi metody snáze 
           aplikovat.
         </p>
       </div>

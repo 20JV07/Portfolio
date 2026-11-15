@@ -48,7 +48,7 @@ export const bachelorSemesters: Semester[] = [
       {
         slug: "IB113",
         code: "IB113",
-        name: "Úvod do programování a algoritmizace",
+        name: "Úvod do programování a\u00A0algoritmizace",
         description:
           "Kurz systematicky uvádí do základních principů algoritmizace a\u00A0procedurálního programování s praktickým využitím jazyka Python. Pokrývá klíčové programátorské konstrukce – od řízení běhu programu přes datové typy a funkce až po implementaci základních algoritmů. Důraz je kladen na osvojení univerzálních programátorských návyků přenositelných do dalších technologií.",
         competencies: [
