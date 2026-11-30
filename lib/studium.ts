@@ -35,9 +35,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Předmět vytváří formální a pojmový základ nezbytný pro teoretickou informatiku. Pokrývá logickou strukturu matematických vět, důkazové techniky včetně matematické indukce a diskrétní struktury, jako jsou množiny, relace, funkce a\u00A0grafy. Cílem je osvojit si přesnou formulaci tvrzení a schopnost aplikovat formální aparát v navazujícím studiu i praxi.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Tvorba a formulace matematických důkazů",
+          "Práce s diskrétními matematickými strukturami",
+          "Rozvoj logického a abstraktního uvažování",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -52,9 +52,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Kurz systematicky uvádí do základních principů algoritmizace a\u00A0procedurálního programování s praktickým využitím jazyka Python. Pokrývá klíčové programátorské konstrukce – od řízení běhu programu přes datové typy a funkce až po implementaci základních algoritmů. Důraz je kladen na osvojení univerzálních programátorských návyků přenositelných do dalších technologií.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Rozšíření znalostí programovacího jazyka Python",
+          "Efektivní využití Pythonu ve složitějších úlohách",
+          "Rozvoj algoritmického a logického myšlení",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -69,9 +69,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Předmět poskytuje komplexní orientaci v moderních informačních technologiích, jejich hardwarových i softwarových komponentách a základních principech fungování operačních systémů a počítačových sítí. Vedle technických souvislostí a\u00A0systémového pohledu klade důraz také na etické, společenské a bezpečnostní rozměry práce v IT.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Etické a společenské aspekty IT",
+          "Aktuální bezpečnostní hrozby v IT",
+          "Teoretické aspekty – počítačové sítě, operační systémy",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -86,9 +86,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Předmět provází celým procesem tvorby a prezentace odborného textu – od volby tématu a kritického hodnocení zdrojů přes samotnou stavbu práce až po její technické a formální zpracování. Důraz klade na etiku vědeckovýzkumné práce a\u00A0přináší přehled klíčových výzkumných metod využívaných ve\u00A0společenských a ekonomických vědách.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Využití nástrojů, které MUNI nabízí",
+          "Formalizace procesu psaní odborné práce",
+          "Používání AI při psaní akademického textu",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -103,9 +103,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Předmět objasňuje základní principy fungování tržního mechanismu a chování ekonomických subjektů. Pokrývá koncepty nabídky, poptávky, elasticity, nákladů, tržních struktur i\u00A0externalit a zkoumá dopady hospodářské politiky. Cílem je osvojit si mikroekonomické analytické nástroje a schopnost aplikovat je na hodnocení reálných ekonomických situací bez obvyklých analytických chyb.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Ekonomické uvažování a rozhodování",
+          "Analýza tržního prostředí",
+          "Interpretace ekonomických souvislostí",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -120,9 +120,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Kurz uvádí do specifik vysokoškolského studia a systematizuje klíčové kompetence oboru podnikové informatiky. Zaměřuje se na\u00A0rozvoj kritického, systémového a interdisciplinárního myšlení i\u00A0moderních stylů učení, jako je peer teaching či Bloomova taxonomie. Cílem je poskytnout ucelený přehled o studijním programu a ukázat praktické možnosti aplikace nabytých znalostí.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Orientace v oboru podnikové informatiky",
+          "Způsoby učení na vysoké škole",
+          "Správné využití AI při studiu",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -137,9 +137,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Předmět uvádí do specifik formální odborné komunikace v\u00A0ekonomickém a obchodním kontextu. Zaměřuje se na rozvoj lingvistických, pragmatických a sociolingvistických dovedností, rozšíření odborné slovní zásoby a zvládnutí gramatických struktur typických pro odborný styl. Důraz klade na aktivní využití jazyka v mluveném i písemném projevu a na reálné komunikační situace.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Ekonomická a obchodní slovní zásoba",
+          "Prezentování odborných témat v angličtině",
+          "Profesionální písemná komunikace",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
@@ -154,9 +154,9 @@ export const bachelorSemesters: Semester[] = [
         description:
           "Kurz se soustředí na matematické nástroje využívané pro popis, modelování a řešení dynamických systémů v ekonomii a\u00A0podnikovém řízení. Zprostředkovává aparát nezbytný pro kvantitativní analýzu reálných problémů trhu a firem. Cílem je vytvořit pevný základ pro samostatnou práci s odbornou literaturou a úspěšné zvládnutí navazujících specializovaných předmětů.",
         competencies: [
-          "Kompetence, kterou sis během kurzu osvojil",
-          "Další konkrétní znalost nebo praktická dovednost",
-          "Schopnost použít poznatky na reálném problému",
+          "Upevnění středoškolských matematických znalostí",
+          "Seznámení se základy pokročilejších matematických metod",
+          "Aplikace matematických metod na ekonomické úlohy",
         ],
         reflection: [
           "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",

@@ -61,7 +61,41 @@ export const projects: PortfolioProject[] = [
   {
     id: "soc-2025",
     title: "Výukový chatbot pro Programování",
-    description: "Popis",
+    description: (
+    <>
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Kontext</span>
+        <p>
+          Zapojil jsem se do celostátní soutěže Středoškolská odborná činnost (SOČ), která
+          studentům umožňuje vyzkoušet si vědeckou práci. Svůj projekt zaměřený na
+          vývoj specializovaného chatbota pro vzdělávání jsem úspěšně obhájil ve školním
+          i&nbsp;krajském kole a&nbsp;mohl tak reprezentovat Jihomoravský kraj na celostátní
+          přehlídce v&nbsp;Teplicích.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co jsem se naučil</span>
+        <p>
+          Největším přínosem pro mě byla první zkušenost se psaním odborného textu. Jelikož šlo
+          o&nbsp;můj dosud největší projekt, naučil jsem se, jak důležité je plánovat a&nbsp;rozvrhnout si
+          jednotlivé kroky do několika měsíců. Důležitou zkušeností pak byla i&nbsp;samotná obhajoba – 
+          musel jsem výsledky své práce shrnout do několikaminutové prezentace
+          a&nbsp;svůj projekt přesvědčivě „prodat“ odborné porotě.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co bych příště změnil</span>
+        <p>
+          Zpětně vidím, že jsem strávil až příliš času psaním teoretické části, přestože šlo
+          především o&nbsp;prakticky zaměřený projekt. Přisuzuji to tomu, že jsem podobný text
+          psal poprvé. Příště bych si ale čas lépe rozvrhl, abych mohl více rozvinout samotnou
+          praktickou část a&nbsp;naplno využít její potenciál.
+        </p>
+      </div>
+    </>
+  ),
     studyLevel: "secondary",
     year: 2025,
     tags: ["Programování", "AI", "Středoškolská odborná činnost"],
@@ -76,7 +110,37 @@ export const projects: PortfolioProject[] = [
   {
     id: "gvidlearn-2025",
     title: "Kvízová aplikace s editorem",
-    description: "Popis",
+        description: (
+    <>
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Kontext</span>
+        <p>
+          Tento projekt jsem vytvořil jako seminární práci do předmětu Programování. Zadáním bylo vytvořit
+          aplikaci na účení s&nbsp;grafickým rozhraním v&nbsp;Javě. Nad rámec zadání jsem přidal integrovaný editor 
+          pro úpravu kurzů.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co jsem se naučil</span>
+        <p>
+          V&nbsp;rámci tohoto projektu jsem si osvojil základní pilíře objektově orientovaného programování
+          a&nbsp;naučil se používat jazyk Java. Při psaní dokumentace jsem se taky naučil základy jazyku UML,
+          který slouží pro vizualizaci a&nbsp;navrhování systémů.
+        </p>
+      </div>
+
+      <div className="project-descriptionSection">
+        <span className="project-subheading">Co bych příště změnil</span>
+        <p>
+          Myslím si, že jsem mohl více času strávit nad návrhem uživatelského rozhraní, protože
+          výsledek vypadá trochu zastarale. Taky je škoda, že jsem UML objevil až po vytvoření projektu,
+          protože mi vytvoření kvalitního návrhu mohlo usnadnit následnou implementaci.
+        </p>
+      </div>
+
+    </>
+  ),
     studyLevel: "secondary",
     year: 2025,
     tags: ["Programování", "Ročníkový projekt"],

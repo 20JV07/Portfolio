@@ -104,27 +104,41 @@ export default function StudiumPage() {
                 <h3>Od programování k Podnikové informatice</h3>
 
                 <div className="study-secondaryText">
+                  
                   <p>
-                    Zde doplním základní informace o svém středoškolském
-                    vzdělání, studijním zaměření a znalostech, které jsem
-                    během studia získal.
+                    Své středoškolské vzdělání jsem absolvoval na Gymnáziu
+                    Brno, Vídeňská, kde jsem studoval šestiletý obor zaměřený
+                    na programování. Ze stejnojmenného předmětu jsem také
+                    maturoval.
                   </p>
 
                   <p>
-                    V tomto odstavci představím zajímavé zkušenosti,
-                    školní aktivity a oblasti, kterým jsem se během
-                    studia věnoval nad rámec běžné výuky.
+                    Vedle výuky jsem se také aktivně zapojoval do organizace
+                    různých akcí, které škola pořádala. Jednalo se například
+                    o&nbsp;propagaci školy na veletrzích nebo Dni otevřených dveří, ale
+                    také o&nbsp;zajímavější projekty, jako je celostátní přehlídka
+                    gymnaziálních sborů Gymnasia Cantant a soutěž pro jihomoravské
+                    středoškoláky Den hejtmanem. Právě díky tomuto projektu jsem
+                    se poprvé seznámil s&nbsp;Ekonomicko-správní fakultou MUNI,
+                    která se do programu také zapojuje. S&nbsp;fakultou jsem se
+                    setkal také prostřednictvím své Středoškolské odborné činnosti,
+                    při níž mi odborné vedení poskytoval školitel z&nbsp;této
+                    fakulty. V&nbsp;maturitním ročníku jsem navíc na této fakultě
+                    absolvoval seminář Podnikatelský plán.
                   </p>
 
                   <p>
-                    Na závěr stručně popíšu, jak středoškolské studium
-                    ovlivnilo moje další směřování a zájem o propojení
-                    technologií, ekonomie a informatiky.
+                    Tyto zkušenosti postupně rozšířily můj původní zájem
+                    o&nbsp;programování o&nbsp;další oblasti, zejména ekonomii
+                    a&nbsp;praktické využití technologií. Uvědomil jsem si, že se
+                    nechci profilovat pouze v&nbsp;jednom oboru, ale rozvíjet své
+                    znalosti napříč různými oblastmi. Nejvíce mé představě
+                    odpovídal studijní obor Podniková informatika.
                   </p>
                 </div>
 
                 <Link href="/projekty#projects-secondary" className="study-secondaryLink">
-                  Prohlédnout projekty
+                  Prohlédnout středoškolské projekty
                   <span aria-hidden="true">↗</span>
                 </Link>
               </div>

@@ -13,26 +13,40 @@ const socialLinks = [
   { name: "Další odkazy", detail: "Ostatní platformy", href: "" },
 ];
 
+
 const personalTraits = [
   {
     number: "01",
-    title: "Trpělivost",
+    title: "Analytické myšlení",
     description:
-      "Při doučování se učím přizpůsobovat tempo i způsob vysvětlení konkrétním potřebám druhého člověka.",
+      "V\u00A0této schopnosti se snažím aktivně zdokonalovat, protože schopnost analyzovat problémy a\u00A0kriticky vyhodnocovat informace považuji za základ programátorských i\u00A0dalších projektů, jako byla například moje Středoškolská odborná činnost.",
   },
   {
     number: "02",
-    title: "Práce v týmu",
+    title: "Komunikativnost a\u00A0schopnost vysvětlovat",
     description:
-      "Den hejtmanem",
+      "Příležitostně se věnuji doučování, při kterém je důležité přizpůsobit způsob vysvětlování i\u00A0tempo potřebám druhého. Výzvou bývá také podat složitější látku srozumitelným způsobem. Díky tomu se ale učím i\u00A0já, protože si upevňuji znalosti, které již mám.",
   },
   {
     number: "03",
+    title: "Práce v\u00A0týmu",
+    description:
+      "Spolupráci v\u00A0týmu jsem si vyzkoušel při školních projektech, nejvíce mě však posunulo vedení organizačního týmu akce Den hejtmanem. Uvědomil jsem si, že nejde jen o\u00A0to zajistit, aby vše fungovalo, ale také o\u00A0to, aby ostatní členové týmu mohli využít své silné stránky a\u00A0měli prostor přicházet s\u00A0vlastními nápady na zlepšení.",
+  },
+  {
+    number: "04",
     title: "Systematický přístup",
     description:
-      "Při učení i práci postupuji krok za krokem a snažím se převádět nápady do konkrétních výsledků.",
+      "Při studiu i\u00A0práci na projektech se snažím udržovat ve věcech pořádek a\u00A0rozdělovat si práci do jednotlivých kroků. Ne vždy je to snadné, ale pomáhá mi to udržet si přehled a\u00A0soustředit se na to, co je v\u00A0danou chvíli nejdůležitější.",
+  },
+  {
+    number: "05",
+    title: "Ochota učit se a\u00A0rozvíjet",
+    description:
+      "Tuto vlastnost pro mě nepředstavuje jen samotné studium ve škole, ale především schopnost učit se samostatně, aktivně vyhledávat nové informace a\u00A0věnovat se tématům, která mě zajímají a\u00A0posouvají dál.",
   },
 ];
+
 
 export default function AboutPage() {
   return (
@@ -43,8 +57,7 @@ export default function AboutPage() {
             O mně<span className="about-accent">.</span>
           </h1>
           <p>
-            Rád propojuji svět technologií, dat a ekonomie. Tady se o mně a o
-            tom, co mě zajímá, dozvíte trochu víc.
+            Tady se o dozvíte trochu víc o tom, kdo jsem a co mě zajímá.
           </p>
         </header>
 
@@ -82,19 +95,29 @@ export default function AboutPage() {
             <h2 id="about-intro-title">
               Ahoj, jsem <span>Jakub.</span>
             </h2>
+            
             <p>
               Studuji <strong>Podnikovou informatiku na Masarykově
-              univerzitě</strong>. Zajímá mě, jak mohou technologie a práce s
-              daty pomáhat lidem a organizacím dělat lepší rozhodnutí.
+              univerzitě</strong>. Zajímá mě propojení dat, ekonomie a&nbsp;
+              technologií a&nbsp;možnosti jejich využití při řešení praktických
+              problémů.
             </p>
+
             <p>
-              Rád se učím nové věci a převádím teorii do praxe. Na tomto webu
-              postupně shromažďuji své studijní výstupy, projekty a zkušenosti.
+              Studium doplňuji vlastními projekty, díky kterým si ověřuji
+              získané znalosti v&nbsp;praxi, rozšiřuji si
+              obzory a&nbsp;objevuji oblasti, kterým bych se chtěl v&nbsp;budoucnu
+              věnovat. Příležitostně se také věnuji doučování.
             </p>
+
             <p>
-              Vedle studia se věnuji také doučování a rozvíjím své znalosti
-              v oblasti programování, analytiky a ekonomie.
+              Volný čas rád trávím s&nbsp;kamarády a&nbsp;lidmi, na kterých mi záleží.
+              Chvíle o&nbsp;samotě si zase rád zpestřím četbou, především fantasy
+              a&nbsp;detektivek, nebo sportem. Dříve jsem se hodně věnoval také
+              modelaření, na které mi dnes bohužel nezbývá tolik času.
+              K&nbsp;práci nebo při procházce si rád pouštím metal.
             </p>
+
             <Link href="/studium" className="about-text-link">
               Více o mém studiu <span aria-hidden="true">↗</span>
             </Link>
@@ -113,11 +136,6 @@ export default function AboutPage() {
                 Jak přistupuji k práci
                 <span className="about-accent">.</span>
               </h2>
-              <p>
-                Každý projekt i nová zkušenost jsou příležitostí k rozvoji.
-                Tohle jsou vlastnosti, na kterých se snažím stavět při studiu
-                i mimo něj.
-              </p>
             </div>
 
             <div className="about-traits-grid">
