@@ -101,7 +101,7 @@ export default function StudiumPage() {
               
 
               <div className="study-secondaryContent">
-                <h3>Od programování k Podnikové informatice</h3>
+                <h3>Od programování k podnikové informatice</h3>
 
                 <div className="study-secondaryText">
                   

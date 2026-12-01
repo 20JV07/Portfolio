@@ -40,11 +40,11 @@ export const bachelorSemesters: Semester[] = [
           "Rozvoj logického a abstraktního uvažování",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Matematické základy informatiky vnímám jako nejtěžší předmět prvního semestru. Největší potíže mi dělala především tvorba matematických důkazů. Bylo pro mě náročné zvyknout si na přesné matematické vyjadřování a\u00A0formulování myšlenek tak, aby byly logicky správné a\u00A0jednoznačné. Na druhou stranu jsem díky předchozím zkušenostem s\u00A0programováním dokázal v\u00A0některých tématech vidět přesah do praxe. Zajímavé mi přišly zejména relace a\u00A0grafy, které lze využít například při modelování vztahů mezi daty v\u00A0databázích, znázornění závislostí mezi jednotlivými částmi programu nebo hledání cest v navigačních systémech. Předmět mi tak ukázal, že matematické koncepty, které se zpočátku mohou zdát poměrně abstraktní, mají v\u00A0informatice konkrétní využití."
         ],
         tags: ["1. semestr", "MUNI FI"],
       },
+      
       {
         slug: "IB113",
         code: "IB113",
@@ -57,8 +57,8 @@ export const bachelorSemesters: Semester[] = [
           "Rozvoj algoritmického a logického myšlení",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Python jsem ovládal již před začátkem semestru, takže pro mě většina probírané látky představovala spíše opakování a\u00A0upevnění dosavadních znalostí. Přesto jsem byl za tento předmět rád, protože jsem jiný předmět zaměřený na programování v\u00A0tomto semestru neměl. Za největší přínos považuji změnu mého přístupu k\u00A0Pythonu. Dříve jsem měl tendenci přenášet do Pythonu postupy známé například z\u00A0jazyka C, během kurzu jsem se více zaměřoval na využívání nástrojů a\u00A0konstrukcí, které Python nabízí. Předmět mi proto zlepšit styl, jakým Python používám."
+
         ],
         tags: ["1. semestr", "MUNI FI"],
       },
@@ -74,8 +74,8 @@ export const bachelorSemesters: Semester[] = [
           "Teoretické aspekty – počítačové sítě, operační systémy",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Způsob výuky v\u00A0tomto předmětu mi vůbec nesedl. Frontální přednášky doprovázené dlouhými prezentacemi plnými zkratek mi nevyhovoval a\u00A0často pro mě bylo obtížné udržet pozornost. Za přínosné považuji rozšíření znalostí v\u00A0oblasti počítačových sítí a\u00A0operačních systémů. Pozitivně hodnotím také to, že vyučující otevírali témata, jako jsou bezpečnostní rizika IT služeb nebo jejich společenské dopady. Těmto souvislostem se podle mě v\u00A0technicky zaměřených předmětech nevěnuje vždy dostatečná pozornost, přestože jsou pro pochopení širší role informačních technologií důležité."
+
         ],
         tags: ["1. semestr", "MUNI FI"],
       },
@@ -91,8 +91,7 @@ export const bachelorSemesters: Semester[] = [
           "Používání AI při psaní akademického textu",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Předmět hodnotím pozitivně, přestože pro mě nebyl prvním setkáním s\u00A0odborným stylem. Podle mého názoru je potřeba schopnost psát odborné testy průběžně procvičovat, protože bez pravidelného využívání se některé postupy snadno zapomínají. Za největší přínos považuji formalizaci celého procesu tvorby odborné práce. Jednotlivé návody a\u00A0doporučení jsou přehledně soustředěny na jednom místě, takže se k\u00A0nim mohu vracet i\u00A0při zpracování dalších prací. Užitečné pro mě bylo také představení knihovních služeb MUNI, především systému Discovery, díky kterému mají studenti přístup k\u00A0placeným odborným zdrojům. Oceňuji rovněž důraz vyučujících na smysluplné využívání nástrojů umělé inteligence při akademickém psaní."
         ],
         tags: ["1. semestr", "MUNI ECON"],
       },
@@ -108,8 +107,8 @@ export const bachelorSemesters: Semester[] = [
           "Interpretace ekonomických souvislostí",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Tento předmět pro mě byl jeden z\u00A0náročnějších, protože jsem se s\u00A0většinou probírané látky setkal poprvé. Příprava mi zabrala poměrně dost času, ale zpětně ji považuji za smysluplnou. Velmi užitečná pro mě byla učebnice od Gregoryho Mankiwa, která dokázala i\u00A0složitější ekonomické principy vysvětlit srozumitelně. Oceňuji také organizaci seminářů, během kterých jsme společně procházeli praktické příklady. Přínosné pro mě bylo rovněž propojení teorie s\u00A0aktuálním děním prostřednictvím článků a\u00A0příkladů z\u00A0reálného života. Díky tomu jsem se postupně naučil v\u00A0jednoduchých tržních situacích rozpoznávat mikroekonomické souvislosti. Zaujalo mě také matematické pozadí předmětu. Především práce s\u00A0derivacemi mi pomohla změnit pohled na jejich praktický význam – přestal jsem je vnímat pouze jako matematickou operaci a\u00A0začal je chápat jako nástroj pro popis změn, například mezních nákladů."
+
         ],
         tags: ["1. semestr", "MUNI ECON"],
       },
@@ -125,8 +124,8 @@ export const bachelorSemesters: Semester[] = [
           "Správné využití AI při studiu",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Nejvíce mě v\u00A0tomto předmětu zaujaly praktické workshopy. Jeden z\u00A0nich byl zaměřený na využití nástrojů umělé inteligence při studiu a\u00A0druhý věnovaný kariérnímu rozvoji. Během toho druhého jsem se poprvé setkal s\u00A0využitím vlastního portfolia jako součástí životopisu. Právě toto mě přivedlo k\u00A0založení tohoto webu, na kterém chci postupně prezentovat své studijní a\u00A0vlastní projekty. Předmět mi tak kromě základní orientace v\u00A0oboru pomohl získat i\u00A0konkrétní inspiraci pro další studium a\u00A0osobní rozvoj."
+
         ],
         tags: ["1. semestr", "MUNI ECON"],
       },
@@ -142,8 +141,8 @@ export const bachelorSemesters: Semester[] = [
           "Profesionální písemná komunikace",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Tento předmět mě velmi mile překvapil. Bylo pro mě osvěžující, že jsme se místo obvyklých témat, jako jsou kamarádi, volný čas nebo zeměpis, na která jsem byl zvyklý ze střední školy, zaměřili na ekonomická a\u00A0obchodní témata. Díky tomu jsem se setkal s\u00A0velkým množstvím nové odborné slovní zásoby, kterou budu muset ještě procvičovat, abych ji dokázal aktivně používat. Celkově mi ale vyhovovalo svižné tempo kurzu a\u00A0jeho praktické zaměření. Jsem také rád, že jsem měl možnost dvakrát prezentovat před spolužáky. Považuji za užitečné si čas od času procvičit vystupování před publikem, navíc v\u00A0anglickém jazyce. Předmět pro mě tak představoval příjemnou změnu oproti dosavadní výuce angličtiny a\u00A0motivoval mě k\u00A0dalšímu rozvíjení odborné slovní zásoby."
+
         ],
         tags: ["1. semestr", "MUNI ECON"],
       },
@@ -159,8 +158,8 @@ export const bachelorSemesters: Semester[] = [
           "Aplikace matematických metod na ekonomické úlohy",
         ],
         reflection: [
-          "Sem patří tvoje osobní reflexe. Co pro tebe bylo nejpřínosnější? Co tě překvapilo?",
-          "Můžeš také vysvětlit, jak jsi poznatky využil v projektu nebo jak je plánuješ využít dál.",
+          "Poměrně velkou část probírané látky jsem již znal ze střední školy, přesto pro mě byl předmět přínosný. Nejvíce oceňuji důraz na schopnost převést slovní zadání ekonomického problému do podoby matematické úlohy. Právě v\u00A0této oblasti mám stále prostor se zlepšovat, protože správně pochopit zadání a\u00A0zvolit vhodný matematický postup pro mě není vždy jednoduché. Některé probírané metody pro mě byly také nové, ale nejvíce si z\u00A0předmětu odnáším poznání, jak lze matematiku prakticky využívat při řešení ekonomických problémů. Právě toto propojení s\u00A0praxí mi na středoškolské matematice chybělo a\u00A0pomohlo mi lépe pochopit její význam v\u00A0dalším studiu."
+
         ],
         tags: ["1. semestr", "MUNI ECON"],
       },

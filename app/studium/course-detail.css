@@ -76,7 +76,14 @@
   box-shadow: none;
   padding-bottom: 38px;
 }
-.course-v2-reflection .course-v2-prose { max-width: 85ch; }
+.course-v2-reflection .course-v2-prose {
+  max-width: none;
+  width: 100%;
+}
+
+.course-v2-reflection p {
+  max-width: none;
+}
 
 @media (max-width: 760px) {
   .course-v2-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }

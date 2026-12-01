@@ -53,7 +53,7 @@ async function CourseContent({ params }: Props) {
             </section>
 
             <section className="course-v2-card course-v2-reflection" aria-labelledby="reflection-title">
-              <h2 id="reflection-title">Osobní reflexe</h2>
+              <h2 id="reflection-title">Zhodnocení předmětu</h2>
               <div className="course-v2-prose">
                 {course.reflection.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
               </div>
