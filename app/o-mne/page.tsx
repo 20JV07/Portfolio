@@ -57,7 +57,7 @@ export default function AboutPage() {
             O mně<span className="about-accent">.</span>
           </h1>
           <p>
-            Tady se o dozvíte trochu víc o tom, kdo jsem a co mě zajímá.
+            Tady se dozvíte trochu víc o tom, kdo jsem a co mě zajímá.
           </p>
         </header>
 
