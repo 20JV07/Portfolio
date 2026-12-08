@@ -36,7 +36,7 @@ async function CourseContent({ params }: Props) {
 
           <div className="course-v2-grid">
             <section className="course-v2-card course-v2-skills" aria-labelledby="competence-title">
-              <h2 id="competence-title">Získané kompetence</h2>
+              <h2 id="competence-title">Získané dovednosti</h2>
               <ul className="course-v2-skillList">
                 {course.competencies.map((competency) => (
                   <li key={competency}>
@@ -53,7 +53,7 @@ async function CourseContent({ params }: Props) {
             </section>
 
             <section className="course-v2-card course-v2-reflection" aria-labelledby="reflection-title">
-              <h2 id="reflection-title">Zhodnocení předmětu</h2>
+              <h2 id="reflection-title">Osobní hodnocení</h2>
               <div className="course-v2-prose">
                 {course.reflection.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
               </div>
